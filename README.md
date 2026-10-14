@@ -1,68 +1,70 @@
 # Kalite
 
-**Akreditasyon kanıtlarını, hesaplamaları ve program çıktılarını aynı çalışma alanında birleştir.**
+**English** · [Türkçe](README.tr.md)
 
-Kalite; MÜDEK/FEDEK akreditasyon hazırlığında ders öğrenme çıktıları, program çıktıları,
-ölçme araçları ve sürekli iyileştirme kanıtlarını izlenebilir bir rapor zincirine dönüştürür.
-Hizmetin arkasındaki Öğretim Eşleştirme uygulaması, bölüm ve program düzeyindeki
-veriyi işler ve denetlenebilir rapor paketleri üretir.
+**Bring accreditation evidence, calculations and program outcomes into one workspace.**
 
-| Bağlantı | Kullanım |
+Kalite supports MÜDEK/FEDEK accreditation preparation by connecting course learning
+outcomes, program outcomes, assessment data and continuous-improvement evidence
+in an auditable reporting chain. Its underlying Öğretim Eşleştirme application
+processes department/program data and produces evidence packages.
+
+| Link | Access |
 | --- | --- |
-| [Tanıtım sitesi ve ekran galerisi](https://kalite.mehmetfatihdogan.com.tr/) | Hizmet, özellikler ve örnek verili arayüzler |
-| [Canlı uygulama](https://kalite-app.mehmetfatihdogan.com.tr/) | Yetkili kurum/operatör hesabıyla giriş |
+| [Product website and screenshot gallery](https://kalite.mehmetfatihdogan.com.tr/) | Service, features and interfaces with sample data |
+| [Live app](https://kalite-app.mehmetfatihdogan.com.tr/) | Authorized institution/operator account required |
 
-![Kalite: program genel bakışı, müfredat eşikleri ve iyileştirme kanıtları](assets/program.webp)
+![Kalite: program overview, curriculum thresholds and improvement evidence](assets/program.webp)
 
-## Özellikler
+## Features
 
-- **Çıktı eşleştirme:** ders öğrenme çıktıları (ÖÇ) ile program çıktıları (PÇ) arasında matrisler.
-- **Ölçme ve değerlendirme:** soru bazlı öğrenci puanları, sınavlar ve çıktı başarı hesapları.
-- **Program görünümü:** müfredat kapsamı, kredi/AKTS eşikleri, yıllar arası trendler ve program raporları.
-- **Sürekli iyileştirme:** kalite döngüsü, kararlar, eylemler ve kanıt bağlantıları.
-- **Denetlenebilir raporlar:** hesaplama dayanaklarıyla PDF/Excel çıktıları ve program kanıt paketi.
-- **Yetki ayrımı:** kurum, bölüm ve kullanıcı rolleri üzerinden erişim.
+- **Outcome mapping:** matrices linking course learning outcomes to program outcomes.
+- **Assessment:** question-level student scores, exams and outcome achievement calculations.
+- **Program overview:** curriculum coverage, credit/ECTS thresholds, multi-year trends and reports.
+- **Continuous improvement:** quality cycles, decisions, actions and linked evidence.
+- **Auditable reporting:** PDF/Excel exports and program evidence packages with calculation inputs.
+- **Access control:** institution, department and user roles.
 
-![Kalite: program kanıt paketi](assets/kanit-paketi.webp)
+![Kalite: program evidence package](assets/kanit-paketi.webp)
 
-Ekran görüntülerindeki kurum, kişi ve öğrenci verileri kurgusal demo verileridir.
-Canlı uygulama hesap gerektirir; açık tanıtım galerisi hesap olmadan incelenebilir.
+Institution, person and student information in screenshots is fictitious demo data.
+The live app requires an account; the public gallery can be viewed without one.
 
-## Teknoloji
+## Technology
 
-| Katman | Teknoloji ve görevi |
+| Layer | Technology and purpose |
 | --- | --- |
-| Web arayüzü | React, TypeScript, Vite |
-| API | NestJS, REST ve OpenAPI |
-| Veri erişimi | Prisma ORM ve migration'lar |
-| Veritabanı | PostgreSQL; ilişkisel model ve hesaplama kayıtları |
-| Oturum | Argon2id parola doğrulama ve HttpOnly oturum çerezleri |
-| Raporlama | PDF ve Excel üretimi |
-| Dağıtım / kontroller | Docker; birim, PostgreSQL entegrasyon ve derleme kontrolleri |
+| Web interface | React, TypeScript, Vite |
+| API | NestJS, REST and OpenAPI |
+| Data access | Prisma ORM and migrations |
+| Database | PostgreSQL; relational model and calculation records |
+| Sessions | Argon2id password verification and HttpOnly session cookies |
+| Reporting | PDF and Excel generation |
+| Deployment / checks | Docker; unit, PostgreSQL integration and build checks |
 
-## Mimari
+## Architecture
 
 ```mermaid
 flowchart LR
-    User[Kurum / operatör] --> Web[React / TypeScript arayüz]
+    User[Institution / operator] --> Web[React / TypeScript interface]
     Web --> API[NestJS REST API]
-    API --> Access[Oturum ve rol kontrolleri]
-    API --> Calculation[ÖÇ - PÇ ve değerlendirme hesapları]
+    API --> Access[Session and role checks]
+    API --> Calculation[Outcome and assessment calculations]
     API --> ORM[Prisma]
     ORM --> DB[(PostgreSQL)]
-    Calculation --> Reports[PDF / Excel / kanıt paketi]
+    Calculation --> Reports[PDF / Excel / evidence package]
 ```
 
-Ölçme verileri, çıktı ilişkileri ve rapor dayanakları aynı ilişkisel modelde tutulur.
-Hesaplamalar tekrar üretilebilir; program raporları kaynak veriye kadar izlenebilir.
-Tanıtım sitesi, uygulamanın veri ve oturum servisinden ayrı çalışır.
+Assessment data, outcome relationships and reporting inputs share one relational
+model. Calculations are reproducible and reports can be traced back to source
+data. The product website runs separately from the application's data and sessions.
 
-## Geliştirici
+## Developer
 
-**Mehmet Fatih Doğan** — gereksinim/model tasarımı, web ve API geliştirme,
-çıktı hesaplamaları, raporlama, yetki sınırları, testler ve dağıtım.
+**Mehmet Fatih Doğan** — requirements/data modeling, web and API development,
+outcome calculations, reporting, access control, tests and deployment.
 
-[Portfolyo ve iletişim](https://mehmetfatihdogan.com.tr/) · [GitHub](https://github.com/fatihdogann)
+[Portfolio & contact](https://mehmetfatihdogan.com.tr/en/) · [GitHub](https://github.com/fatihdogann)
 
-Bu depo hizmetin ürün ve teknik tanıtımını içerir. Hizmet kapsamı ve iletişim
-bilgileri tanıtım sitesindedir.
+This repository presents the product and its technical architecture.
+Service scope and contact information are available on the product website.
