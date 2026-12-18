@@ -19,10 +19,11 @@ processes department/program data and produces evidence packages.
 ## Features
 
 - **Outcome mapping:** matrices linking course learning outcomes to program outcomes.
-- **Assessment:** question-level student scores, exams and outcome achievement calculations.
-- **Program overview:** curriculum coverage, credit/ECTS thresholds, multi-year trends and reports.
+- **Assessment:** question-level student scores, exams and outcome achievement calculations; rubric, design project and seminar results join program outcomes with their own weights; student-level outcome transcripts and course syllabi.
+- **Program overview:** curriculum coverage, credit/ECTS thresholds, multi-year trends and reports; MÜDEK, FEDEK and TYYÇ framework matrices.
+- **Educational objectives and stakeholders:** program educational objectives (PEA) with PEA–PÇ tables, stakeholder lists, survey results and a review cycle.
 - **Continuous improvement:** quality cycles, decisions, actions and linked evidence.
-- **Auditable reporting:** PDF/Excel exports and program evidence packages with calculation inputs.
+- **Auditable reporting:** PDF/Excel exports and program evidence packages with calculation inputs; course and program report versions are immutable and hash-stamped.
 - **Access control:** institution, department and user roles.
 
 ![Kalite: program evidence package](assets/kanit-paketi.webp)

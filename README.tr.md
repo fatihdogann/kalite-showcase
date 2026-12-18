@@ -19,10 +19,11 @@ veriyi işler ve denetlenebilir rapor paketleri üretir.
 ## Özellikler
 
 - **Çıktı eşleştirme:** ders öğrenme çıktıları (ÖÇ) ile program çıktıları (PÇ) arasında matrisler.
-- **Ölçme ve değerlendirme:** soru bazlı öğrenci puanları, sınavlar ve çıktı başarı hesapları.
-- **Program görünümü:** müfredat kapsamı, kredi/AKTS eşikleri, yıllar arası trendler ve program raporları.
+- **Ölçme ve değerlendirme:** soru bazlı öğrenci puanları, sınavlar ve çıktı başarı hesapları; rubrik, tasarım projesi ve seminer sonuçları PÇ hesabına kendi ağırlığıyla katılır; öğrenci bazlı PÇ erişim karnesi ve ders izlencesi.
+- **Program görünümü:** müfredat kapsamı, kredi/AKTS eşikleri, yıllar arası trendler ve program raporları; MÜDEK, FEDEK ve TYYÇ çerçeve matrisleri.
+- **Eğitim amaçları ve paydaşlar:** Program Eğitim Amaçları (PEA), PEA–PÇ tabloları, paydaş listesi, anket sonuçları ve gözden geçirme çevrimi.
 - **Sürekli iyileştirme:** kalite döngüsü, kararlar, eylemler ve kanıt bağlantıları.
-- **Denetlenebilir raporlar:** hesaplama dayanaklarıyla PDF/Excel çıktıları ve program kanıt paketi.
+- **Denetlenebilir raporlar:** hesaplama dayanaklarıyla PDF/Excel çıktıları ve program kanıt paketi; ders ve program rapor sürümleri değişmez ve hash'lidir.
 - **Yetki ayrımı:** kurum, bölüm ve kullanıcı rolleri üzerinden erişim.
 
 ![Kalite: program kanıt paketi](assets/kanit-paketi.webp)
